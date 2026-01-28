@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusVault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="NexusVault — La sécurité réinventée">
+    <meta name="description" content="NexusVault est un écosystème de sécurité intelligent avec double compartiment, verrouillage électronique et application connectée.">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nexusvault.online/">
+    <meta property="og:title" content="NexusVault — La sécurité réinventée">
+    <meta property="og:description" content="Découvrez NexusVault : un coffre intelligent, connecté et ultra-sécurisé pour vos biens les plus précieux.">
+    <meta property="og:image" content="assets/img/favico.png">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://nexusvault.online/">
+    <meta name="twitter:title" content="NexusVault — La sécurité réinventée">
+    <meta name="twitter:description" content="Un écosystème de sécurité intelligent, doté d’un double compartiment et d’une application mobile sécurisée.">
+    <meta name="twitter:image" content="assets/img/favico.png">
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/favico.png" type="image/png">
+</head>
+<body>
+    <div class="background">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+    </div>
+    <header class="site-header">
+        <nav class="main-nav gradientBorder">
+            <a href="#hero" class="nav-logo gradientText">NexusVault</a>
+            <div class="nav-links">
+                <a href="#introduction">Introduction</a>
+                <a href="#features">Fonctionnalités</a>
+                <a href="#app">Application</a>
+                <a href="mailto:contact@nexusvault.online" class="nav-cta">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title animated gradientText">NexusVault.</h1>
+                <p class="hero-subtitle animated">La sécurité réinventée.</p>
+            </div>
+        </section>
+        <section id="introduction" class="intro-section">
+            <div class="container animated">
+                <h2 class="gradientText">Conçu pour votre tranquillité d'esprit.</h2>
+                <p>NexusVault n'est pas un simple coffre. C'est un écosystème de sécurité intelligent, doté d'un double compartiment unique et d'un contrôle total via une application mobile intuitive.</p>
+            </div>
+        </section>
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="grid-layout">
+                    <div class="feature-item gradientBorder animated">
+                        <h3>Double Compartiment</h3>
+                        <p>Un compartiment secret pour vos biens les plus précieux, et un compartiment leurre pour déjouer toute tentative d'intrusion.</p>
+                    </div>
+                    <div class="feature-item gradientBorder animated">
+                        <h3>Codes Intelligents</h3>
+                        <p>Optez pour un code manuel ou un code aléatoire généré par un algorithme de cryptographie pour une sécurité inviolable.</p>
+                    </div>
+                    <div class="feature-item gradientBorder animated">
+                        <h3>Verrouillage Électronique</h3>
+                        <p>Piloté par une carte Arduino, le mécanisme est ultra-réactif, silencieux et fiable, assurant un accès instantané et sécurisé.</p>
+                    </div>
+                    <div class="feature-item gradientBorder animated">
+                        <h3>Application Connectée</h3>
+                        <p>Contrôlez, surveillez et recevez des alertes en temps réel via une application simple, intuitive et chiffrée de bout en bout.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="app" class="app-section">
+            <div class="container split-layout">
+                <div class="text-content animated">
+                    <h2>Le contrôle total, au creux de votre main.</h2>
+                    <p>L'application NexusVault vous donne un accès complet à votre système. Surveillez les alentours avec la caméra intégrée, gérez les accès, consultez l'historique et recevez des alertes en temps réel, où que vous soyez.</p>
+                </div>
+                <div class="image-content animated">
+                    <img src="assets/img/preview-app.png" alt="Interface de l'application mobile NexusVault">
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container animated">
+            <h2 class="gradientText">La sécurité n'attend pas.</h2>
+            <a href="mailto:contact@nexusvault.online" class="footer-cta">contact@nexusvault.online</a>
+            <p>Projet NexusVault.</p>
+        </div>
+    </footer>
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    entry.target.style.setProperty('--delay', `${index * 100}ms`);
+                    entry.target.classList.add('show');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        const animatedElements = document.querySelectorAll('.animated');
+        animatedElements.forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
